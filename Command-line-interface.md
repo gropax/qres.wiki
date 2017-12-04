@@ -16,6 +16,7 @@ $ seq 3 | qres get | qres mod -f title,description -c 'mycmd -x'  # Modify using
 ```
 ## Generic commands
 ### Get resources using `qget`
+Fetch an object using its location URL:
 ```zsh
 $ echo "http://boug.re/resources/1" | qget
 ```
