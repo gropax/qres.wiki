@@ -20,6 +20,12 @@ Fetch an object using its location URL:
 ```zsh
 $ echo "http://boug.re/resources/1" | qget
 ```
+Can fetch objects of different types, from different locations:
+```zsh
+$ echo "http://boug.re/resources/1\nhttp://grou.be/tags/2" | qget
+```
+Can fetch objects from their ids. (Is it really useful, since we indentify them by their URL?)
+```zsh
 $ qget res 123
 $ seq 3 | qget res
 $ qget res 123 | qmod -f title --editor
