@@ -14,8 +14,12 @@ Edit resources on server:
 $ seq 3 | qres get | qres mod -f title,description --editor  # Edit fields in Vim
 $ seq 3 | qres get | qres mod -f title,description -c 'mycmd -x'  # Modify using external command
 ```
-Generic command:
+## Generic commands
+### Get resources using `qget`
 ```zsh
+$ echo "http://boug.re/resources/1" | qget
+```
 $ qget res 123
+$ seq 3 | qget res
 $ qget res 123 | qmod -f title --editor
 ```
