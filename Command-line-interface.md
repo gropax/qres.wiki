@@ -70,4 +70,7 @@ cuisine,poulet
 ...
 Pour que cela fonctionne, chaque ligne doit contenir, en plus des données relatives à l'objet, des métas données concernant l'exécution en cours.
 
-Possibilité d'accéder aux champs de
+Possibilité d'accéder aux champs des sous objets:
+```zsh
+$ qget -r tags.name
+```
